@@ -1,0 +1,18 @@
+[project]
+name = "retrovisor-proto"
+version = "0.1.0"
+description = "Protótipo do pipeline Retrovisor: vídeo -> signals.parquet -> regras -> events.json"
+requires-python = ">=3.12"
+dependencies = [
+    "numpy",
+    "pandas",
+    "pyarrow",
+    "pydantic",
+    "opencv-python-headless",
+    "ultralytics",
+    "pytest",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
